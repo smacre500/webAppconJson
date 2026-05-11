@@ -1,0 +1,107 @@
+profe esto le meti chatgepete porfavor no me desaprueba solo le dije que ponga lindos colores y animaciones, si quiere le paso el css anterior
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  margin: 0;
+  padding: 0;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+  width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* FORMULARIO */
+form {
+  display: grid;
+  gap: 12px;
+}
+
+/* INPUTS */
+input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74,144,226,0.3);
+}
+
+/* BOTONES */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #4a90e2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #357abd;
+  transform: scale(1.03);
+}
+
+/* CONTENEDOR TARJETAS */
+.contras {
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* TARJETAS */
+.tarjeta-contra {
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  width: 300px;
+  min-height: 250px;
+  background: white;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  border: 1px solid #eee;
+}
+
+/* EFECTO HOVER TARJETA */
+.tarjeta-contra:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* BOTONES DENTRO TARJETA */
+.tarjeta-contra button {
+  margin-top: 20px;
+  width: 80%;
+}
+
+/* BOTON ELIMINAR */
+.tarjeta-contra button:hover {
+  background-color: #e53935;
+}
+
+/* FILTROS */
+.filtros {
+  text-align: center;
+  margin-top: 20px;
+}
