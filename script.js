@@ -15,7 +15,7 @@ const guardarEnLocalStorage = () => {
 };
 
 const crearEntrada = (url, nombre, password) => ({
-  id: Date.now(), //milisegundos que pasaron desde el 1 de enero de 1970
+  id: Date.now(), //milisegundos
   url,
   nombre,
   password,
