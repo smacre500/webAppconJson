@@ -3,8 +3,8 @@ const inputUrl = document.getElementById("input-url");
 const inputNombre = document.getElementById("input-nombre");
 const inputPass = document.getElementById("input-password");
 const form = document.getElementById("form-contra");
-const contenedorContras = document.querySelector(".contras"); // Donde se verán los DIVs
-const inputBusqueda = document.querySelector(".filtros input"); // El buscador
+const contenedorContras = document.querySelector(".contras"); // donde se ven los divs
+const inputBusqueda = document.querySelector(".filtros input"); // el filtro que busca
 
 let contra = JSON.parse(localStorage.getItem("contra")) || [];
 let terminoBusqueda = "";
@@ -86,7 +86,7 @@ form.addEventListener("submit", (e) => {
   form.reset();
 });
 
-//filtro de búsqueda
+//filtro de busqueda
 inputBusqueda.addEventListener("input", (e) => {
   terminoBusqueda = e.target.value;
   render();
